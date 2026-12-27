@@ -31,7 +31,7 @@ Grab the latest build from [Releases](https://github.com/weem3w/dimshelf/release
 
 Supported platforms: Windows, macOS.
 
-> SmartScreen / Gatekeeper notice: builds are not code-signed yet. On Windows choose "More info → Run anyway"; on macOS right-click → Open on first launch.
+> SmartScreen / Gatekeeper notice: builds are not code-signed yet. On Windows choose "More info → Run anyway". On macOS, allow the app via **System Settings → Privacy & Security → "Open Anyway"** (newer macOS removed the right-click shortcut) — full steps are in the install guide bundled inside the dmg.
 
 ## Privacy
 
